@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — ClientDock | SASSy.code by Summer Bethany Davis</title>
+  <meta name="description"
+    content="ClientDock by Summer Bethany Davis (SASSy.code) — Branded client onboarding portals for agencies, freelancers, and consultants. Collect assets, forms, and e-signatures in one magic link.">
+  <meta name="author" content="Summer Bethany Davis">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="ClientDock — Branded Client Onboarding SaaS | SASSy.code">
+  <meta property="og:description"
+    content="Onboard new clients in 10 minutes instead of 40 email threads. Branded portals, drag-and-drop file vaults, e-signatures, and automatic nudges.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://summsum1203.github.io/Portfolio-Website/products.html">
+  <meta property="og:image" content="assets/img/summer-headshot.png">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicons/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="assets/favicons/site.webmanifest">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Portfolio Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Page-Specific Enhancements matching SASSy.code tokens -->
+  <style>
+    .cd-preview-box {
+      padding: 1.75rem;
+      text-align: left;
+    }
+
+    .cd-preview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .cd-progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: var(--radius-full);
+      background: var(--border-subtle);
+      overflow: hidden;
+      margin: 0.75rem 0 1.25rem;
+    }
+
+    .cd-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--sassy-pink), var(--cyber-cyan));
+      border-radius: var(--radius-full);
+      transition: width 0.25s ease;
+    }
+
+    .cd-step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .cd-step-item {
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .cd-step-item.done {
+      border-color: var(--border-cyan);
+    }
+
+    .cd-step-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .cd-step-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .cd-status-pill {
+      font-family: var(--font-code);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.22rem 0.65rem;
+      border-radius: var(--radius-full);
+      background: rgba(0, 240, 255, 0.12);
+      border: 1px solid var(--border-cyan);
+      color: var(--cyber-cyan);
+      white-space: nowrap;
+    }
+
+    .cd-roi-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      padding: 2.25rem;
+    }
+
+    .cd-roi-slider {
+      width: 100%;
+      accent-color: var(--sassy-pink);
+      cursor: pointer;
+    }
+
+    .cd-roi-output {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-cyan);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+
+    .cd-roi-big {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      color: var(--cyber-cyan);
+      margin: 0.35rem 0;
+      line-height: 1.1;
+    }
+
+    .cd-pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.75rem;
+    }
+
+    @media (max-width: 860px) {
+      .cd-roi-card {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip directly to main content</a>
+
+  <!-- Ambient Dynamic Glow Mesh Background -->
+  <div class="ambient-mesh" aria-hidden="true">
+    <div class="glow-orb orb-pink"></div>
+    <div class="glow-orb orb-violet"></div>
+    <div class="glow-orb orb-cyan"></div>
+  </div>
+
+  <!-- Primary Site Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="SASSy code homepage">
+        <div class="brand-badge" aria-hidden="true">S</div>
+        <div class="brand-name">SASSy<span>.code</span></div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">← Portfolio</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="#roi-calculator">ROI Calculator</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="store.html" style="color: var(--sassy-pink);">Store 🛍️</a></li>
+          <li><a href="community-relief.html" style="color: var(--cyber-cyan);">Community Relief 🛸</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Controls -->
+      <div class="nav-controls">
+        <button id="btn-terminal-trigger" class="btn-terminal-nav" title="Launch interactive SASSy CLI (Ctrl+K)"
+          aria-label="Open Interactive SASSy CLI Terminal">
+          <span>&gt;_</span> CLI
+        </button>
+
+        <button id="btn-theme-toggle" class="btn-icon" title="Toggle Theme" aria-label="Toggle Light/Dark Theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+
+        <a href="#pricing" class="btn btn-primary btn-card">
+          <span>Get ClientDock</span>
+        </a>
+
+        <button id="btn-mobile-menu" class="btn-icon menu-toggle" aria-label="Toggle Navigation Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+
+    <!-- PRODUCTS HERO SECTION -->
+    <section class="hero-section store-hero" aria-labelledby="products-hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="store-badge">
+            <span>⚓ Flagship SaaS Product · ClientDock</span>
+          </div>
+
+          <h1 id="products-hero-title">
+            Onboard New Clients in <span class="gradient-text">10 Minutes</span>—Not 40 Email Threads.
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>ClientDock</strong> gives agencies, freelancers, and consultants one branded magic-link portal where
+            clients upload brand assets, answer intake briefs, and sign kickoff scopes—with automatic nudges when steps stall.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#pricing" class="btn btn-primary">
+              <span>View Plans &amp; Subscribe</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a id="products-app-cta" href="store.html" class="btn btn-outline">
+              <span>Browse Full Store</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics-strip">
+            <div class="metric-item">
+              <strong>Zero Passwords</strong>
+              <span>Client Magic Links</span>
+            </div>
+            <div class="metric-item">
+              <strong>Audit Vault</strong>
+              <span>Timestamped E-Signatures</span>
+            </div>
+            <div class="metric-item">
+              <strong>Auto-Nudge</strong>
+              <span>48h Stalled Reminders</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live Portal Preview Card -->
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-card cd-preview-box">
+              <div class="cd-preview-header">
+                <strong style="font-size: 0.95rem;">Northstar Creative Studio</strong>
+                <span class="cd-status-pill" id="cd-preview-pct">67% Complete</span>
+              </div>
+              <div style="font-size: 0.85rem; color: var(--text-muted);">
+                Portal: <strong style="color: var(--text-main);">Veloce Coffee — Shopify CRO Sprint</strong>
+              </div>
+              <div class="cd-progress-track">
+                <div class="cd-progress-fill" id="cd-preview-bar" style="width: 67%;"></div>
+              </div>
+
+              <div class="cd-step-list">
+                <div class="cd-step-item done">
+                  <div>
+                    <div class="cd-step-title">1. Upload Brand Logo &amp; Kit</div>
+                    <div class="cd-step-sub">veloce-crest-dark.png</div>
+                  </div>
+                  <span class="cd-status-pill">Done</span>
+                </div>
+                <div class="cd-step-item done">
+                  <div>
+                    <div class="cd-step-title">2. Primary Conversion Goal</div>
+                    <div class="cd-step-sub">Direct e-commerce checkout</div>
+                  </div>
+                  <span class="cd-status-pill">Done</span>
+                </div>
+                <div class="cd-step-item" id="cd-sign-card">
+                  <div>
+                    <div class="cd-step-title">3. Kickoff Scope Sign-Off</div>
+                    <div class="cd-step-sub" id="cd-sign-sub">Awaiting client digital signature</div>
+                  </div>
+                  <button type="button" class="btn btn-primary btn-card" id="cd-sign-btn">Preview Sign</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW CLIENTDOCK WORKS -->
+    <section id="features" class="store-info-section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Why Agencies Switch</span>
+          <h2 id="features-title">Built to Eliminate <span class="gradient-cyan">Kickoff Bottlenecks</span></h2>
+          <p>Turn messy Google Drive folders and forgotten email attachments into a repeatable onboarding workflow.</p>
+        </div>
+
+        <div class="pathway-grid">
+          <article class="pathway-card">
+            <span class="pathway-step-num">01 · Blueprints</span>
+            <h4>Reusable Templates</h4>
+            <p>Launch client onboarding checklists in 10 seconds with file drops, URLs, dropdowns, calendar actions, and legal sign-offs.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">02 · Magic Links</span>
+            <h4>Zero-Login Portals</h4>
+            <p>Clients click one unguessable link styled with your studio's brand accent—no extra passwords or friction.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">03 · Automation</span>
+            <h4>Auto-Nudge Engine</h4>
+            <p>Spot portals stalled beyond 48 hours, dispatch personalized reminder emails, and stream completions to Slack or Zapier.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">04 · Audit Trail</span>
+            <h4>Signed Scope &amp; Vault</h4>
+            <p>Every signature records timestamp and IP alongside uploaded client assets, ready to export as CSV or JSON anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ROI CALCULATOR -->
+    <section id="roi-calculator" class="store-section" aria-labelledby="roi-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">ROI Calculator</span>
+          <h2 id="roi-title">See How Many Billable Hours <span class="gradient-text">You Reclaim</span></h2>
+          <p>Estimate the monthly time and revenue ClientDock saves your studio.</p>
+        </div>
+
+        <div class="store-card cd-roi-card">
+          <div>
+            <div class="form-group">
+              <label for="cd-roi-clients">New clients onboarded per month: <strong id="cd-roi-clients-val">6</strong></label>
+              <input id="cd-roi-clients" class="cd-roi-slider" type="range" min="1" max="30" value="6">
+            </div>
+            <div class="form-group">
+              <label for="cd-roi-hours">Admin hours chasing files &amp; approvals per client: <strong id="cd-roi-hours-val">3.5</strong> hrs</label>
+              <input id="cd-roi-hours" class="cd-roi-slider" type="range" min="1" max="10" step="0.5" value="3.5">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="cd-roi-rate">Effective hourly rate: <strong id="cd-roi-rate-val">$125</strong>/hr</label>
+              <input id="cd-roi-rate" class="cd-roi-slider" type="range" min="50" max="350" step="15" value="125">
+            </div>
+          </div>
+
+          <div class="cd-roi-output">
+            <div class="store-badge-inline">Estimated Monthly Value Reclaimed</div>
+            <div class="cd-roi-big" id="cd-roi-dollars">$1,969 / mo</div>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;">
+              Reclaiming <strong id="cd-roi-hours-saved" style="color: var(--text-main);">15.8 hours/mo</strong> (75% fewer manual follow-ups).
+            </p>
+            <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; border-top: 1px solid var(--border-subtle); font-size: 0.92rem;">
+              <span style="color: var(--text-muted);">Return vs. Pro Plan ($39/mo)</span>
+              <strong style="color: var(--cyber-cyan); font-size: 1.15rem;" id="cd-roi-multiple">50x ROI</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="store-info-section" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Recurring Plans · Powered by Stripe</span>
+          <h2 id="pricing-title">Choose Your <span class="gradient-cyan">ClientDock</span> Plan</h2>
+          <p>Start free or subscribe monthly or yearly with instant Stripe checkout.</p>
+
+          <div class="store-plan-toggle" role="group" aria-label="Billing interval" style="margin-top: 1.25rem;">
+            <button type="button" class="store-plan-btn active" data-cd-interval="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="store-plan-btn" data-cd-interval="yearly" aria-pressed="false">Yearly (Save 20%)</button>
+          </div>
+        </div>
+
+        <div class="cd-pricing-grid">
+          <!-- Starter -->
+          <article class="store-card">
+            <div class="store-card-header">
+              <span class="store-badge-inline">Starter</span>
+              <h3 class="store-card-title">Starter Free</h3>
+              <div class="store-price-row">
+                <span class="store-price">$0</span>
+                <span class="store-billing">/ month · Free forever</span>
+              </div>
+            </div>
+            <p class="store-card-desc">Test the complete onboarding workflow with your first two active client portals.</p>
+            <ul class="store-feature-list">
+              <li>2 active client portals</li>
+              <li>50 MB asset vault storage</li>
+              <li>3 starter agency templates</li>
+              <li>Timestamped e-signatures &amp; CSV export</li>
+            </ul>
+            <div class="store-card-actions">
+              <button type="button" class="btn btn-outline store-buy-btn" data-cd-request="Starter Free ($0/mo)">
+                <span>Request Access</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Pro Studio -->
+          <article class="store-card featured-store-card">
+            <div class="store-card-header">
+              <span class="store-badge-inline">Most Popular</span>
+              <h3 class="store-card-title">ClientDock Pro Studio</h3>
+              <div class="store-price-row">
+                <span class="store-price" id="cd-pro-price">$39</span>
+                <span class="store-billing" id="cd-pro-billing">/ month · Cancel anytime</span>
+              </div>
+            </div>
+            <p class="store-card-desc">Built for freelancers, designers, and consultants onboarding clients every week.</p>
+            <ul class="store-feature-list">
+              <li>25 active client portals</li>
+              <li>2 GB encrypted asset vault storage</li>
+              <li>Custom studio accent color &amp; branding</li>
+              <li>Automated 48h nudges &amp; Slack/Zapier webhooks</li>
+            </ul>
+            <div class="store-card-actions" style="flex-direction: column;">
+              <a id="cd-pro-cta" href="https://buy.stripe.com/3cIaEWdv80ITbg800bMQ01" target="_blank" rel="noopener noreferrer" class="btn btn-primary store-buy-btn" style="width: 100%;">
+                <span>Buy Pro Yearly ($372/yr)</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <div id="cd-pro-buy-button-slot"></div>
+            </div>
+          </article>
+
+          <!-- Agency Scale -->
+          <article class="store-card">
+            <div class="store-card-header">
+              <span class="store-badge-inline">Teams &amp; Scale</span>
+              <h3 class="store-card-title">ClientDock Agency Scale</h3>
+              <div class="store-price-row">
+                <span class="store-price" id="cd-agency-price">$99</span>
+                <span class="store-billing" id="cd-agency-billing">/ month · Cancel anytime</span>
+              </div>
+            </div>
+            <p class="store-card-desc">Unlimited portals and full white-label client experience for high-volume retainers.</p>
+            <ul class="store-feature-list">
+              <li>Unlimited active client portals</li>
+              <li>20 GB asset vault storage</li>
+              <li>White-label portals (no ClientDock badge)</li>
+              <li>Priority onboarding &amp; support</li>
+            </ul>
+            <div class="store-card-actions">
+              <button type="button" class="btn btn-outline store-buy-btn" id="cd-agency-cta" data-cd-request="ClientDock Agency Scale">
+                <span>Request Agency Access</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.92rem; color: var(--text-muted);">
+          Already subscribed?
+          <a href="https://billing.stripe.com/p/login/eVq4gy3Uy1MXesBdkkbMQ00" target="_blank" rel="noopener noreferrer"
+            style="color: var(--cyber-cyan); text-decoration: underline; font-weight: 600;">
+            Manage subscription, cards &amp; invoices in Stripe Customer Portal ↗
+          </a>
+        </div>
+
+        <div class="store-custom-cta">
+          <div>
+            <h3>Looking for UI Kits, Templates, or Other Apps?</h3>
+            <p>Browse all SASSy.code web apps, WCAG checklists, and digital creator kits inside the full store.</p>
+          </div>
+          <a href="store.html" class="btn btn-cyan">
+            <span>Open SASSy.code Store</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-copy">
+        <p>&copy; 2026 Summer Bethany Davis · <strong>SASSy.code Web Development</strong></p>
+        <p style="font-size: 0.8rem; color: var(--text-dim); margin-top: 0.25rem;">ClientDock &amp; Digital Products · Securely powered by Stripe.</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="index.html" class="social-link">Portfolio</a>
+        <a href="store.html" class="social-link">Store</a>
+        <a href="community-relief.html" class="social-link">Newport Relief</a>
+        <a href="https://github.com/summsum1203" target="_blank" rel="noopener" class="social-link">GitHub</a>
+        <a href="#products-hero-title" class="social-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- REQUEST ACCESS / CHECKOUT MODAL -->
+  <div id="store-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="store-modal-title">
+    <div class="modal-content">
+      <button id="store-modal-close" class="modal-close" aria-label="Close Checkout Notice">&times;</button>
+      <div id="store-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SASSY TERMINAL MODAL -->
+  <div id="terminal-overlay" class="terminal-overlay" role="dialog" aria-modal="true"
+    aria-label="Interactive SASSy CLI Console">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-yellow"></span>
+          <span class="terminal-dot dot-green"></span>
+        </div>
+        <div class="terminal-title">summer@sassycode: ~ (interactive cli)</div>
+        <button id="terminal-close" class="terminal-close" aria-label="Close Terminal">&times;</button>
+      </div>
+      <div class="terminal-body">
+        <div id="terminal-output" class="terminal-output">
+          <p class="highlight">✨ Welcome to the SASSy.code Interactive CLI! ✨</p>
+          <p>Type <strong class="prompt-line">help</strong> to see all commands, or try <strong class="highlight">store</strong>!</p>
+        </div>
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">visitor@sassycode:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false"
+            aria-label="Terminal command input">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/terminal.js"></script>
+</body>
+
+</html>

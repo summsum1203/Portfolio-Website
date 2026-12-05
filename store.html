@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SASSy.code Store | Digital Products &amp; Web Apps — Summer Bethany Davis</title>
+  <meta name="description"
+    content="Shop digital products, accessible UI kits, templates, and indie web apps crafted by Summer Bethany Davis (SASSy.code). Instant checkout via Stripe.">
+  <meta name="author" content="Summer Bethany Davis">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="SASSy.code Store — Digital Products &amp; Indie Web Apps">
+  <meta property="og:description"
+    content="Accessible web apps, UI component kits, and creator templates built with clean code and SASSy attitude. Secure Stripe checkout.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/summer-headshot.png">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicons/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="assets/favicons/site.webmanifest">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip directly to main content</a>
+
+  <!-- Ambient Dynamic Glow Mesh Background -->
+  <div class="ambient-mesh" aria-hidden="true">
+    <div class="glow-orb orb-pink"></div>
+    <div class="glow-orb orb-violet"></div>
+    <div class="glow-orb orb-cyan"></div>
+  </div>
+
+  <!-- Primary Site Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="SASSy code homepage">
+        <div class="brand-badge" aria-hidden="true">S</div>
+        <div class="brand-name">SASSy<span>.code</span></div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">← Portfolio</a></li>
+          <li><a href="products.html">ClientDock</a></li>
+          <li><a href="#store-catalog" class="active">Products &amp; Apps</a></li>
+          <li><a href="#how-it-works">How Checkout Works</a></li>
+          <li><a href="community-relief.html" style="color: var(--cyber-cyan);">Community Relief 🛸</a></li>
+          <li><a href="index.html#contact">Custom Work</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Controls -->
+      <div class="nav-controls">
+        <button id="btn-terminal-trigger" class="btn-terminal-nav" title="Launch interactive SASSy CLI (Ctrl+K)"
+          aria-label="Open Interactive SASSy CLI Terminal">
+          <span>&gt;_</span> CLI
+        </button>
+
+        <button id="btn-theme-toggle" class="btn-icon" title="Toggle Theme" aria-label="Toggle Light/Dark Theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+
+        <a href="#store-catalog" class="btn btn-primary btn-card">
+          <span>Browse Shop</span>
+        </a>
+
+        <button id="btn-mobile-menu" class="btn-icon menu-toggle" aria-label="Toggle Navigation Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+
+    <!-- STORE HERO SECTION -->
+    <section class="hero-section store-hero" aria-labelledby="store-hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="store-badge">
+            <span>🛍️ SASSy.code Digital Shop · Stripe Powered</span>
+          </div>
+
+          <h1 id="store-hero-title">
+            Digital Products &amp; <span class="gradient-text">Indie Web Apps</span> Built to Ship.
+          </h1>
+
+          <p class="hero-subtitle">
+            Explore every web app, accessible UI component kit, and digital template I build—available for instant download or access with secure <strong>Stripe Checkout</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#store-catalog" class="btn btn-primary">
+              <span>Shop Digital Releases</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#how-it-works" class="btn btn-outline">
+              <span>Licensing &amp; Delivery</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics-strip">
+            <div class="metric-item">
+              <strong>Stripe</strong>
+              <span>Encrypted Instant Checkout</span>
+            </div>
+            <div class="metric-item">
+              <strong>WCAG AA</strong>
+              <span>Accessible by Default</span>
+            </div>
+            <div class="metric-item">
+              <strong>Zero Bloat</strong>
+              <span>Clean Source &amp; Docs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Card -->
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-card store-spotlight-card">
+              <div class="store-spotlight-icon" aria-hidden="true">⚡</div>
+              <h3>Built in Newport, TN.<br>Ready Worldwide.</h3>
+              <p class="store-spotlight-copy">
+                Every release in this catalog is handcrafted with semantic HTML, modern CSS, and vanilla JavaScript—plus lifetime updates for the version you purchase.
+              </p>
+              <div class="store-spotlight-tags">
+                <span class="tech-tag">Instant Download</span>
+                <span class="tech-tag">Stripe Links</span>
+                <span class="tech-tag">Commercial Friendly</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE CATALOG SECTION -->
+    <section id="store-catalog" class="store-section" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Catalog</span>
+          <h2 id="catalog-title">Apps &amp; Digital <span class="gradient-cyan">Releases</span></h2>
+          <p>Filter by category or search for a specific app, UI kit, or template.</p>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="store-toolbar">
+          <div class="project-filters" role="group" aria-label="Filter store products by category">
+            <button type="button" class="store-filter-btn active" data-store-filter="all">All Releases</button>
+            <button type="button" class="store-filter-btn" data-store-filter="app">Web Apps</button>
+            <button type="button" class="store-filter-btn" data-store-filter="digital-product">Digital Products</button>
+            <button type="button" class="store-filter-btn" data-store-filter="bundle">Bundles</button>
+          </div>
+
+          <div class="store-search-wrap">
+            <label for="store-search" class="skip-link">Search products and apps</label>
+            <input type="search" id="store-search" class="form-control store-search-input"
+              placeholder="Search apps, templates, kits..." aria-label="Search digital products and apps">
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid (Populated by js/store.js) -->
+        <div id="store-grid" class="store-grid" aria-live="polite">
+          <!-- Cards rendered dynamically from js/store.js -->
+        </div>
+
+        <div id="store-empty-state" class="store-empty-state" hidden>
+          <p>No products matched your filter. Try clearing the search or selecting <strong>All Releases</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW CHECKOUT & LICENSING WORKS -->
+    <section id="how-it-works" class="store-info-section" aria-labelledby="checkout-info-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Simple &amp; Transparent</span>
+          <h2 id="checkout-info-title">Checkout, Delivery &amp; <span class="gradient-text">Licensing</span></h2>
+          <p>Fast, secure purchasing powered by Stripe Payment Links.</p>
+        </div>
+
+        <div class="pathway-grid">
+          <article class="pathway-card">
+            <span class="pathway-step-num">01 · Checkout</span>
+            <h4>Pay Securely via Stripe</h4>
+            <p>Click any <strong>Buy with Stripe</strong> button to open an encrypted Stripe Checkout page supporting cards, Apple Pay, and Google Pay.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">02 · Delivery</span>
+            <h4>Instant Access</h4>
+            <p>After payment, Stripe redirects you straight to your download or app access link and emails your receipt automatically.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">03 · License</span>
+            <h4>Personal &amp; Client Use</h4>
+            <p>Use templates, UI kits, and tools in unlimited personal or single-client projects. Please don't resell the raw source kit as-is.</p>
+          </article>
+
+          <article class="pathway-card">
+            <span class="pathway-step-num">04 · Support &amp; Billing</span>
+            <h4>Direct Help &amp; Self-Serve Portal</h4>
+            <p>Manage subscriptions or download invoices in the <a href="https://billing.stripe.com/p/login/eVq4gy3Uy1MXesBdkkbMQ00" target="_blank" rel="noopener noreferrer" style="color: var(--cyber-cyan); text-decoration: underline;">Stripe Customer Portal ↗</a>, or email <a href="mailto:summerD1203@gmail.com" style="color: var(--cyber-cyan);">summerD1203@gmail.com</a>.</p>
+          </article>
+        </div>
+
+        <!-- Custom App / Product Banner -->
+        <div class="store-custom-cta">
+          <div>
+            <h3>Want a Custom Web App or Digital Tool?</h3>
+            <p>I build accessible web apps, interactive landing pages, and custom front-end tools for small businesses and creators.</p>
+          </div>
+          <a href="index.html#contact" class="btn btn-cyan">
+            <span>Request a Custom Build</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-copy">
+        <p>&copy; 2026 Summer Bethany Davis · <strong>SASSy.code Web Development</strong></p>
+        <p style="font-size: 0.8rem; color: var(--text-dim); margin-top: 0.25rem;">Digital Products &amp; Apps · Securely powered by Stripe Payment Links.</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="index.html" class="social-link">Portfolio</a>
+        <a href="community-relief.html" class="social-link">Newport Relief</a>
+        <a href="https://github.com/summsum1203" target="_blank" rel="noopener" class="social-link">GitHub</a>
+        <a href="#store-hero-title" class="social-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STRIPE LINK / ORDER FALLBACK MODAL -->
+  <div id="store-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="store-modal-title">
+    <div class="modal-content">
+      <button id="store-modal-close" class="modal-close" aria-label="Close Checkout Notice">&times;</button>
+      <div id="store-modal-body">
+        <!-- Populated by js/store.js when a product's Stripe Payment Link is not yet configured -->
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SASSY TERMINAL MODAL (EASTER EGG) -->
+  <div id="terminal-overlay" class="terminal-overlay" role="dialog" aria-modal="true"
+    aria-label="Interactive SASSy CLI Console">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-yellow"></span>
+          <span class="terminal-dot dot-green"></span>
+        </div>
+        <div class="terminal-title">summer@sassycode: ~ (interactive cli)</div>
+        <button id="terminal-close" class="terminal-close" aria-label="Close Terminal">&times;</button>
+      </div>
+      <div class="terminal-body">
+        <div id="terminal-output" class="terminal-output">
+          <p class="highlight">✨ Welcome to the SASSy.code Interactive CLI! ✨</p>
+          <p>Type <strong class="prompt-line">help</strong> to see all commands, or try <strong class="highlight">store</strong>!</p>
+        </div>
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">visitor@sassycode:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false"
+            aria-label="Terminal command input">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/terminal.js"></script>
+</body>
+
+</html>

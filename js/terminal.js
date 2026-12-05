@@ -28,6 +28,7 @@
 <p><strong>bio</strong>         - Summer's story & non-traditional superpower</p>
 <p><strong>education</strong>   - Academic credentials (APSU 4.0, APUS 3.41 & AIU honors)</p>
 <p><strong>projects</strong>    - Featured production apps & case studies</p>
+<p><strong>store</strong>       - Shop digital products &amp; indie web apps 🛍️</p>
 <p><strong>skills</strong>      - Core tech stack & design capabilities</p>
 <p><strong>attitude</strong>    - Dispense a fresh dose of SASSy tech wisdom</p>
 <p><strong>shysti</strong>      - Meet Shysti Mae, Chief Happiness Officer 🐾</p>
@@ -124,6 +125,11 @@
     relief: () => {
       window.location.href = 'community-relief.html';
       return `<p class="success">🛸 Opening the Newport Community Relief landing page...</p>`;
+    },
+
+    store: () => {
+      window.location.href = 'store.html';
+      return `<p class="success">🛍️ Opening the SASSy.code Digital Products &amp; Apps Store...</p>`;
     },
 
     feedmysheep: () => `
