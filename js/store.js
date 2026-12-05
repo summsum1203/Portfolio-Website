@@ -35,14 +35,14 @@ const STORE_CATALOG = [
         label: 'Monthly',
         price: '$39',
         billingLabel: '/ month · Cancel anytime',
-        stripeUrl: '', // Paste Monthly Stripe Payment Link here (e.g. 'https://buy.stripe.com/...')
+        stripeUrl: 'https://buy.stripe.com/8x24gy8aO4Z9esB2FGbMQ03',
         buttonLabel: 'Subscribe Monthly'
       },
       yearly: {
         label: 'Yearly (Save 20%)',
         price: '$372',
         billingLabel: '/ year · $31/mo',
-        stripeUrl: 'https://buy.stripe.com/3cIaEWdv80ITbg800bMQ01',
+        stripeUrl: 'https://buy.stripe.com/6oUfZggHkajtbgpeoobMQ02',
         buttonLabel: 'Subscribe Yearly'
       }
     },

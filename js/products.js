@@ -7,8 +7,8 @@ const CLIENTDOCK_PORTFOLIO_CONFIG = {
   // Paste your deployed Render/Railway URL here once hosted (e.g. 'https://clientdock.onrender.com')
   appUrl: '',
   // Live Stripe Payment Links & Customer Portal
-  proYearlyPaymentLink: 'https://buy.stripe.com/3cIaEWdv80ITbg800bMQ01',
-  proMonthlyPaymentLink: '',
+  proYearlyPaymentLink: 'https://buy.stripe.com/6oUfZggHkajtbgpeoobMQ02',
+  proMonthlyPaymentLink: 'https://buy.stripe.com/8x24gy8aO4Z9esB2FGbMQ03',
   agencyYearlyPaymentLink: '',
   agencyMonthlyPaymentLink: '',
   customerPortalUrl: 'https://billing.stripe.com/p/login/eVq4gy3Uy1MXesBdkkbMQ00',
