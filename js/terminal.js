@@ -135,8 +135,8 @@
     feedmysheep: () => `
 <p class="highlight" style="color: #ffaa40;">❤️ FEED MY SHEEP MINISTRIES &amp; CAROL LIVINGSTON</p>
 <p>A true pillar of unconditional grace and love in Newport, Cocke County, TN:</p>
-<p>• <strong>Free Hot Meals:</strong> Serves a warm, freshly prepared meal to anyone who comes to them.</p>
-<p>• <strong>Personal Necessities:</strong> Distributes donated hygiene products, toiletries, and clothing at zero charge.</p>
+<p>• <strong>Sunday Service &amp; Meal:</strong> Holds a church service every Sunday, followed by a warm, freshly prepared meal for anyone who comes.</p>
+<p>• <strong>Personal Necessities (As Available):</strong> Distributes donated hygiene products, toiletries, and clothing at zero charge whenever supplies are available.</p>
 <p>• <strong>100% Donation-Powered:</strong> Survives solely on community donations and voluntary contributions.</p>
 <p>• <strong>Carol Livingston:</strong> A wonderful, selfless person who has donated many years of her life to helping the homeless and others in need.</p>
 <p class="prompt-line">👉 Learn more on the <a href="community-relief.html#feed-my-sheep" style="color: #00f0ff; text-decoration: underline;">Feed My Sheep spotlight section</a>!</p>
