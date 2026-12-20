@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaQuest — Learn to Code with Java (Beginner to Pro)</title>
+  <meta name="description" content="Interactive Java programming game from Beginner to Pro. Master variables, loops, OOP, recursion, HashMaps, and Streams in a live cyber-arena and test suite." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#code-editor" class="skip-link">Skip to Java Code Editor</a>
+
+  <!-- Top Navigation & Player HUD -->
+  <header class="hud-bar" role="banner">
+    <div class="hud-left">
+      <a href="../index.html" class="back-link" title="Back to Portfolio" aria-label="Back to Portfolio">
+        <span aria-hidden="true">&larr;</span> Portfolio
+      </a>
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">{J}</span>
+        <div>
+          <h1 class="brand-title">JavaQuest</h1>
+          <span class="brand-sub">Beginner &rarr; Pro Arena</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hud-center">
+      <button id="btn-level-map" class="hud-btn hud-btn-outline" aria-haspopup="dialog" aria-controls="level-modal">
+        <span class="tier-dot" id="hud-tier-dot"></span>
+        <span id="hud-level-label">Level 1: Hello, JVM!</span>
+        <span aria-hidden="true">&#9662;</span>
+      </button>
+    </div>
+
+    <div class="hud-right">
+      <div class="xp-widget" aria-label="Player Rank and XP">
+        <div class="xp-meta">
+          <span id="player-rank" class="rank-badge">Apprentice</span>
+          <span id="player-xp-text" class="xp-text">0 XP</span>
+        </div>
+        <div class="xp-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="xp-progressbar">
+          <div class="xp-fill" id="xp-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <button id="btn-sandbox" class="hud-btn hud-btn-ghost" title="Open Free Java Sandbox">
+        Sandbox
+      </button>
+      <button id="btn-sound" class="hud-btn hud-btn-icon" aria-pressed="true" title="Toggle Sound Effects" aria-label="Toggle Sound Effects">
+        <span id="sound-icon" aria-hidden="true">&#128266;</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main IDE + Arena Workspace -->
+  <main class="workspace" id="main-workspace">
+    <!-- Left Column: Briefing + Code Editor -->
+    <section class="panel-left" aria-label="Mission and Code Editor">
+      <!-- Mission Briefing Card -->
+      <article class="briefing-card" id="briefing-card">
+        <div class="briefing-header">
+          <div class="briefing-badges">
+            <span class="badge badge-tier" id="level-tier-badge">Tier 1 &bull; Beginner</span>
+            <span class="badge badge-mode" id="level-mode-badge">Cyber Grid</span>
+          </div>
+          <div class="briefing-actions">
+            <button id="btn-hint" class="mini-btn" title="Show a hint">Hint (<span id="hint-count">0/2</span>)</button>
+            <button id="btn-solution" class="mini-btn mini-btn-warn" title="Reveal reference solution">Solution</button>
+          </div>
+        </div>
+
+        <h2 class="briefing-title" id="level-title">Hello, JVM!</h2>
+        <p class="briefing-desc" id="level-desc">Loading level...</p>
+
+        <div class="concept-box" id="concept-box">
+          <div class="concept-label">Quick Syntax</div>
+          <div class="concept-body" id="level-concept"></div>
+        </div>
+
+        <div class="hint-banner hidden" id="hint-banner" role="status">
+          <strong>Hint:</strong> <span id="hint-text"></span>
+        </div>
+      </article>
+
+      <!-- Java Code Editor -->
+      <section class="editor-card" aria-label="Java Code Editor">
+        <div class="editor-toolbar">
+          <div class="file-tab">
+            <span class="file-dot"></span>
+            <span id="editor-filename">Main.java</span>
+          </div>
+          <div class="editor-controls">
+            <label class="speed-label" for="speed-select">
+              Speed
+              <select id="speed-select" aria-label="Execution animation speed">
+                <option value="260">1x</option>
+                <option value="120" selected>2x</option>
+                <option value="45">5x</option>
+                <option value="0">Instant</option>
+              </select>
+            </label>
+            <button id="btn-reset" class="mini-btn" title="Reset code to starter template">Reset</button>
+            <button id="btn-run" class="run-btn" title="Run Java Code (Ctrl+Enter)">
+              <span aria-hidden="true">&#9654;</span> Run Code
+            </button>
+          </div>
+        </div>
+
+        <div class="editor-body">
+          <div class="line-numbers" id="line-numbers" aria-hidden="true">1</div>
+          <div class="code-stack">
+            <pre class="code-highlight" id="code-highlight" aria-hidden="true"><code id="code-highlight-inner"></code></pre>
+            <textarea
+              id="code-editor"
+              class="code-textarea"
+              spellcheck="false"
+              autocomplete="off"
+              autocapitalize="off"
+              aria-label="Write your Java code here"
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="editor-footer">
+          <span class="shortcut-tip"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> to Run &bull; <kbd>Tab</kbd> to Indent</span>
+          <span class="status-pill" id="engine-status">Ready</span>
+        </div>
+      </section>
+    </section>
+
+    <!-- Right Column: Visual Arena / Test Suite + Console/Memory -->
+    <section class="panel-right" aria-label="Game Arena and Output">
+      <!-- Visual Stage -->
+      <div class="stage-card">
+        <div class="stage-header">
+          <span class="stage-title" id="stage-title">Cyber Grid Arena</span>
+          <div class="stage-metrics" id="stage-metrics">
+            <span class="metric-pill" id="metric-steps">Steps: 0</span>
+            <span class="metric-pill" id="metric-gems">Gems: 0/0</span>
+          </div>
+        </div>
+
+        <!-- Canvas for Grid Levels -->
+        <div class="canvas-wrap" id="canvas-wrap">
+          <canvas id="arena-canvas" width="560" height="360" aria-label="JavaQuest Game Arena"></canvas>
+          <div class="hero-legend" aria-hidden="true">
+            <span><i class="leg-dot leg-hero"></i> CyberBot</span>
+            <span><i class="leg-dot leg-gem"></i> Data Gem</span>
+            <span><i class="leg-dot leg-enemy"></i> Bug</span>
+            <span><i class="leg-dot leg-goal"></i> Portal</span>
+          </div>
+        </div>
+
+        <!-- Test Suite for Algorithm / OOP / Pro Levels -->
+        <div class="testsuite-wrap hidden" id="testsuite-wrap">
+          <div class="testsuite-summary" id="testsuite-summary">
+            Run your Java code to execute all unit tests.
+          </div>
+          <ul class="test-list" id="test-list" aria-label="Unit Test Results"></ul>
+        </div>
+      </div>
+
+      <!-- Bottom Inspector Tabs: Console, Variables, Docs -->
+      <div class="inspector-card">
+        <div class="inspector-tabs" role="tablist" aria-label="Output Inspector">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="console" id="tab-console">
+            Console <span class="tab-badge hidden" id="console-badge">0</span>
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="memory" id="tab-memory">
+            Memory &amp; Vars
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="docs" id="tab-docs">
+            Java API &amp; Cheat Sheet
+          </button>
+        </div>
+
+        <div class="inspector-panes">
+          <div class="tab-pane active" id="pane-console" role="tabpanel" aria-labelledby="tab-console">
+            <div class="console-output" id="console-output" aria-live="polite">
+              <div class="console-line console-muted">// System.out output and compiler messages appear here.</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="pane-memory" role="tabpanel" aria-labelledby="tab-memory">
+            <div class="memory-grid" id="memory-grid">
+              <div class="console-muted">// Run code to inspect variables in scope.</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="pane-docs" role="tabpanel" aria-labelledby="tab-docs">
+            <div class="docs-content" id="docs-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Level Map Modal -->
+  <div class="modal-backdrop hidden" id="level-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title">JavaQuest Curriculum Map</h2>
+          <p class="modal-sub">Progress from Apprentice (Beginner) to JVM Grandmaster (Pro)</p>
+        </div>
+        <button id="btn-close-modal" class="hud-btn hud-btn-icon" aria-label="Close Level Map">&times;</button>
+      </div>
+      <div class="modal-body" id="level-map-grid"></div>
+    </div>
+  </div>
+
+  <!-- Victory Banner / Modal -->
+  <div class="modal-backdrop hidden" id="victory-modal" role="dialog" aria-modal="true" aria-labelledby="victory-title">
+    <div class="modal-dialog modal-victory">
+      <div class="victory-glow" aria-hidden="true">&#10003;</div>
+      <h2 id="victory-title">Level Complete!</h2>
+      <p id="victory-subtitle" class="modal-sub">All assertions passed cleanly.</p>
+      <div class="victory-stats">
+        <div class="v-stat">
+          <span class="v-label">XP Earned</span>
+          <span class="v-value" id="victory-xp">+100 XP</span>
+        </div>
+        <div class="v-stat">
+          <span class="v-label">Rank</span>
+          <span class="v-value" id="victory-rank">Apprentice</span>
+        </div>
+      </div>
+      <div class="victory-actions">
+        <button id="btn-replay-level" class="hud-btn hud-btn-outline">Replay</button>
+        <button id="btn-next-level" class="run-btn">Next Level &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="java-engine.js"></script>
+  <script src="levels.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
