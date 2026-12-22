@@ -33,7 +33,7 @@
 <p><strong>attitude</strong>    - Dispense a fresh dose of SASSy tech wisdom</p>
 <p><strong>shysti</strong>      - Meet Shysti Mae, Chief Happiness Officer 🐾</p>
 <p><strong>aliensuit</strong>   - Newport homeless relief &amp; wearable sleeping bags 🛸</p>
-<p><strong>feedmysheep</strong> - Feed My Sheep Ministries &amp; Carol Livingston ❤️</p>
+<p><strong>feedmysheep</strong> - Feed My Sheep Ministries &amp; Carol &amp; Dayton Livingston ❤️</p>
 <p><strong>donate</strong>      - Sponsor an Alien Suit for an unsheltered neighbor</p>
 <p><strong>presentation</strong> - View Summer's Canva Portfolio Slide Deck</p>
 <p><strong>resume</strong>      - Download Summer's ATS-friendly resume</p>
@@ -133,12 +133,12 @@
     },
 
     feedmysheep: () => `
-<p class="highlight" style="color: #ffaa40;">❤️ FEED MY SHEEP MINISTRIES &amp; CAROL LIVINGSTON</p>
+<p class="highlight" style="color: #ffaa40;">❤️ FEED MY SHEEP MINISTRIES &amp; CAROL &amp; DAYTON LIVINGSTON</p>
 <p>A true pillar of unconditional grace and love in Newport, Cocke County, TN:</p>
 <p>• <strong>Sunday Service &amp; Meal:</strong> Holds a church service every Sunday, followed by a warm, freshly prepared meal for anyone who comes.</p>
 <p>• <strong>Personal Necessities (As Available):</strong> Distributes donated hygiene products, toiletries, and clothing at zero charge whenever supplies are available.</p>
 <p>• <strong>100% Donation-Powered:</strong> Survives solely on community donations and voluntary contributions.</p>
-<p>• <strong>Carol Livingston:</strong> A wonderful, selfless person who has donated many years of her life to helping the homeless and others in need.</p>
+<p>• <strong>Carol &amp; Dayton Livingston:</strong> A wonderful, selfless couple who run Feed My Sheep together and have donated many years of their lives to helping the homeless and others in need.</p>
 <p class="prompt-line">👉 Learn more on the <a href="community-relief.html#feed-my-sheep" style="color: #00f0ff; text-decoration: underline;">Feed My Sheep spotlight section</a>!</p>
 `,
 
